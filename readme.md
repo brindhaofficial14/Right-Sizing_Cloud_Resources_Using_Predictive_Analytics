@@ -1,0 +1,3 @@
+This project aims to develop a predictive analytics tool that automatically recommends the ”right size” of cloud resources based on an application’s historical usage patterns. This tool leverages machine learning
+models to predict future resource demands, enabling optimal resource allocation that balances cost-efficiency, performance, and operational needs. The key objectives include minimizing cloud expenses by avoiding over-provisioning, improving performance through timely scaling, and reducing the manual effort involved in resource management. By leveraging predictive models, we aim to optimize the usage of cloud resources, minimizing waste
+and avoiding capacity shortages.
